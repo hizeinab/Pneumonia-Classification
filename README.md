@@ -108,3 +108,4 @@ The CAM implementation:
 
 - Dataset: [RSNA Pneumonia Detection Challenge](https://www.kaggle.com/c/rsna-pneumonia-detection-challenge)
 - CAM method: [Learning Deep Features for Discriminative Localization](https://arxiv.org/abs/1512.04150) (Zhou et al., 2015)
+- Udemy Course: Deep Learning with PyTorch for Medical Image Analysis
